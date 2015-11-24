@@ -41,30 +41,30 @@ Once injected, the backend uses the [MutationObserver](https://developer.mozilla
 **Note**: Our backend is somewhat of an experiment so as to get a better idea of what kind of API it would be useful to get straight from Angular 2.0. The future goal of this is to retrieve this information from the API of the framework, and get a better idea of what the shape of it could be.
 
 ```
-+-----------------------------------------+   +---------------------------------------------+   +-------------------------------------+
-|                                         |   |                                             |   |                                     |
-|  Inspected Application (IA)             |   |  Middleware (MW)                            |   |  Front-End (FE)                     |
-|                                         |   |                                             |   |                                     |
-+-----------------------------------------+   +---------------------------------------------+   +-------------------------------------+
-|                                         |   |                                             |   |                                     |
-|  +-----------------------------------+  |   |  +-----------------+   +-----------------+  |   |  Dev Tools Page                     |
-|  |                                   |  |   |  |                 |   |                 |  |   |                                     |
-|  |  Back-End (BE)                    |  |   |  |  Content        |   |  Background     |  |   |  + Angular 2 application            |
-|  |                                   |  |   |  |  Script (CS)    |   |  Script (BS)    |  |   |                                     |
-|  +-----------------------------------+  |   |  |                 |   |                 |  |   |  + Flux style architecture          |
-|  |                                   |  |   |  |                 |   |                 |  |   |                                     |
-|  |  - Listens to changes on DOM  <---------------+             +------->               |  |   |  + Emits UserActions                |
-|  |                                   |  |   |  |                 |   |                 |  |   |                                     |
-|  |  - Sends data through MW      +--------------->             <-------+               |  |   |  + Listens to BE & FE Actions       |
-|  |                                   |  |   |  |      +          |   |       ^  +      |  |   |                                     |
-|  |                 ^                 |  |   |  +------|----------+   +-------|--|------+  |   |                                     |
-|  +-----------------|-----------------+  |   |         |                      |  |         |   |                                     |
-|                    |                    |   |         |                      |  +---------------> - BE Action                       |
-|                    +--------------------+---+---------+                      |            |   |                                     |
-|                      CS injects the BE  |   |                                +------------------+ - User(FE) Action                 |
-|                      into the IA        |   |                                             |   |                                     |
-|                                         |   |                                             |   |                                     |
-+-----------------------------------------+   +---------------------------------------------+   +-------------------------------------+
++-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
+|                                         |     |                                             |     |                                     |
+|  Inspected Application (IA)             |     |  Middleware (MW)                            |     |  Front-End (FE)                     |
+|                                         |     |                                             |     |                                     |
++-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
+|                                         |     |                                             |     |                                     |
+|  +-----------------------------------+  |     |  +-----------------+   +-----------------+  |     |  Dev Tools Page                     |
+|  |                                   |  |     |  |                 |   |                 |  |     |                                     |
+|  |  Back-End (BE)                    |  |     |  |  Content        |   |  Background     |  |     |  - Angular 2 application            |
+|  |                                   |  |     |  |  Script (CS)    |   |  Script (BS)    |  |     |                                     |
+|  +-----------------------------------+  |     |  |                 |   |                 |  |     |  - Flux style architecture          |
+|  |                                   |  |     |  |                 |   |                 |  |     |                                     |
+|  |  * Listens to changes on DOM  <-----------------+             +------->               |  |     |  - Emits UserActions                |
+|  |                                   |  |     |  |                 |   |                 |  |     |                                     |
+|  |  * Sends data through MW      +----------------->             <-------+               |  |     |  - Listens to BE & FE Actions       |
+|  |                                   |  |     |  |      +          |   |       ^  +      |  |     |                                     |
+|  |                 ^                 |  |     |  +------|----------+   +-------|--|------+  |     |                                     |
+|  +-----------------|-----------------+  |     |         |                      |  |         |     |                                     |
+|                    |                    |     |         |                      |  +-----------------> * BE Action                       |
+|                    +--------------------+-----+---------+                      |            |     |                                     |
+|                      CS injects the BE  |     |                                +--------------------+ * User(FE) Action                 |
+|                      into the IA        |     |                                             |     |                                     |
+|                                         |     |                                             |     |                                     |
++-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
 
 Communication between BE & CS is done using the            Communication between CS & BS is done using the chrome.runtime.onMessage,  
 windows.postMessage and window.onMessage APIs              chrome.runtime.sendMessage and chrome.runtime.onMessage APIs               
