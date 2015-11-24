@@ -1,6 +1,12 @@
 ## Overview
 
-This document hopes to address issues (reported and unreported) raised by developers trying to setup a developing environment as well as become guide on making changes to the codebase.
+This document hopes to address issues (reported and unreported) raised by developers trying to setup a developing environment and become handy documentation for making changes to the codebase.
+
+Sections
+* [gettingStarted](https://github.com/rangle/batarangle/wiki/Developer-Guide#getting-started)
+  * [download](https://github.com/rangle/batarangle/wiki/Developer-Guide#download)
+  * [usingGit](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
+  * [buildingAndTesting](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
 
 ## Getting Started
 
@@ -19,7 +25,7 @@ Run `git rebase upstream/master` - to fast forward your local branch to upstream
 
 Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
 
-#### Building and testing the extension
+#### Building and Testing
 
 1. Run `npm install`.
 2. Run `npm run build` (errors related to typing files conflicts can be ignore for now).
