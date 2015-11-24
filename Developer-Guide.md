@@ -3,12 +3,14 @@
 This document hopes to address issues (reported and unreported) raised by developers trying to setup a developing environment and become handy documentation for making changes to the codebase.
 
 Sections
-* [gettingStarted](https://github.com/rangle/batarangle/wiki/Developer-Guide#getting-started)
+* [getting-started](https://github.com/rangle/batarangle/wiki/Developer-Guide#getting-started)
   * [download](https://github.com/rangle/batarangle/wiki/Developer-Guide#download)
-  * [usingGit](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
-  * [buildingAndTesting](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
+  * [using-git](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
+  * [building-and-testing](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
 
 ## Getting Started
+
+It would be very beneficial if you plan on making changes to the codebase to go over the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) first, or at least have them as reference.
 
 #### Download
 
