@@ -1,4 +1,4 @@
-### **Welcome to the Batarangle Wiki**
+## **Welcome to the Batarangle Wiki**
 
 Want to quickly try out the extension? Get started with our [readme](https://github.com/rangle/batarangle/blob/master/README.md#trying-out-the-extension).
 
