@@ -1,4 +1,5 @@
-The architecture of the Batarangle dev tools extensions can be broken down into 3 parts:
+The architecture of the Batarangle dev tools extensions can be broken down into 3 parts:  
+You can view the [architecture diagram here](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture#batarangle-architecture-diagram).
 
 1. **Front-end**: displays the component view of the inspected application and other debugging information.
 2. **Middleware**: communication between the inspected application and the dev tools.
