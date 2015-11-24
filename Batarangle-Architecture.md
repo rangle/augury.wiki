@@ -40,6 +40,8 @@ Once injected, the backend uses the [MutationObserver](https://developer.mozilla
 
 **Note**: Our backend is somewhat of an experiment so as to get a better idea of what kind of API it would be useful to get straight from Angular 2.0. The future goal of this is to retrieve this information from the API of the framework, and get a better idea of what the shape of it could be.
 
+
+## Batarangle Architecture Diagram
 ```
 +-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
 |                                         |     |                                             |     |                                     |
@@ -67,5 +69,5 @@ Once injected, the backend uses the [MutationObserver](https://developer.mozilla
 +-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
 
 Communication between BE & CS is done using the            Communication between CS & BS is done using the chrome.runtime.onMessage,  
-windows.postMessage and window.onMessage APIs              chrome.runtime.sendMessage and chrome.runtime.onMessage APIs               
+window.postMessage and window.onMessage APIs               chrome.runtime.sendMessage and chrome.runtime.onMessage APIs               
 ```
