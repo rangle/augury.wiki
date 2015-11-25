@@ -24,6 +24,6 @@
 |                                         |     |                                             |     |                                     |
 +-----------------------------------------+     +---------------------------------------------+     +-------------------------------------+
 
-Communication between BE & CS is done using the            Communication between CS & BS is done using the chrome.runtime.onMessage,  
+Communication between BE & CS is done using the            Communication between CS & BS is done using the chrome.runtime.onConnect,  
 window.postMessage and window.onMessage APIs               chrome.runtime.sendMessage and chrome.runtime.onMessage APIs               
 ```
