@@ -8,7 +8,7 @@ The architecture of the Batarangle dev tools extensions can be broken down into 
 
 #### Batarangle Architecture Diagram
 
-The following notes can be referenced using the [architecture diagram](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture#batarangle-architecture-diagram).
+The following notes can be referenced using the [architecture diagram](https://github.com/rangle/batarangle/wiki/Architecture-Diagram).
 
 ## Frontend
 
