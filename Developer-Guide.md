@@ -10,17 +10,19 @@ Sections
 * [making-changes](https://github.com/rangle/batarangle/wiki/Developer-Guide#making-changes)
   * [front-end](https://github.com/rangle/batarangle/wiki/Developer-Guide#front-end)
 
+***
+
 ## Getting Started
 
 It would be very beneficial if you plan on making changes to the codebase to go over the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) first, or at least have them as reference.
 
-#### Download
+### Download
 
 1. Fork the repo and create your branch from `master`.
 2. Add rangle/batarangle to your remotes `git remote add upstream git@github.com:rangle/batarangle.git`.
 3. After cloning to local directory, create your own branch.
 
-#### Using Git
+### Using Git
 
 Here at Rangle we strive to adhere to the following [guidelines](http://rangle.io/guidelines/#9.1.). It is expected that any PR that is made will be branched off a forked rangle/batarangle master and have a sensible name with a "feature/bug/chore" prefix (e.g. feature-colour-picker).
 
@@ -29,7 +31,7 @@ Run `git rebase upstream/master` - to fast forward your local branch to upstream
 
 Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
 
-#### Building and Testing
+### Building and Testing
 
 1. Run `npm install`.
 2. Run `npm run build` (errors related to typing files conflicts can be ignore for now).
@@ -44,12 +46,38 @@ You can test out the extension with a quick example app. In a different terminal
 3. Run `npm install http-server` - if you don't have it already.
 4. Run `http-server` on the todo-mvc-example root folder.
 
+***
+
 ## Making changes
 
 So you want to make some changes to the application. Again, we recommend taking a look at the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) before trying to make changes to the app, as it will give you a better idea of where to find things.
 
-#### Front-End
+### Front-End
 
-So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular 2 app running as an extension, so getting acquainted with [Angular 2](https://angular.io/) is a good idea. We are using a [Flux](https://facebook.github.io/flux/) style application architecture with the help of [RxJS](https://github.com/Reactive-Extensions/RxJS).
+So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular2 app running as an extension, so getting acquainted with [Angular2](https://angular.io/) is a good idea. We are using a [Flux](https://facebook.github.io/flux/) style application architecture with the help of [RxJS](https://github.com/Reactive-Extensions/RxJS).
 
-The extension is separated into various components, which can be found in **batarangle/frontend/components**. If you want to make changes to specific parts of the application, you have to figure out what component they belong to. Each of these components will have their **.ts** file containing the component class and Angular 2 decorators.
+Basic Structure:
+* Front-End
+  * Component
+    * Controller
+    * Template
+  * Actions
+    * User
+    * Backend
+  * Stores
+
+#### Components
+
+The extension is separated into various components, which can be found in **batarangle/frontend/components**. If you want to make changes to specific parts of the application, you have to figure out what component they belong to. 
+
+**Controllers**
+
+Each of these components will have their **.ts** file containing the component class and Angular 2 decorators.
+
+**Templates**
+
+#### Actions
+
+#### Stores
+
+***
