@@ -9,6 +9,9 @@ Sections
   * [building-and-testing](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
 * [making-changes](https://github.com/rangle/batarangle/wiki/Developer-Guide#making-changes)
   * [front-end](https://github.com/rangle/batarangle/wiki/Developer-Guide#front-end)
+    * [components](https://github.com/rangle/batarangle/wiki/Developer-Guide#components)
+    * [actions](https://github.com/rangle/batarangle/wiki/Developer-Guide#actions)
+    * [stores](https://github.com/rangle/batarangle/wiki/Developer-Guide#stores)
 
 ***
 
@@ -56,7 +59,7 @@ So you want to make some changes to the application. Again, we recommend taking 
 
 So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular2 app running as an extension, so getting acquainted with [Angular2](https://angular.io/) is a good idea. We are using a [Flux](https://facebook.github.io/flux/) style application architecture with the help of [RxJS](https://github.com/Reactive-Extensions/RxJS).
 
-Basic Structure:
+_Structure Overview_
 * Front-End
   * Component
     * Controller
@@ -76,8 +79,14 @@ Each of these components will have their **.ts** file containing the component c
 
 **Templates**
 
+Sometimes we have templates.
+
 #### Actions
 
+_The fact or process of doing something, typically to achieve an aim._
+
 #### Stores
+
+Where you get groceries.
 
 ***
