@@ -7,6 +7,8 @@ Sections
   * [download](https://github.com/rangle/batarangle/wiki/Developer-Guide#download)
   * [using-git](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
   * [building-and-testing](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
+* [making-changes](https://github.com/rangle/batarangle/wiki/Developer-Guide#making-changes)
+  * [front-end](https://github.com/rangle/batarangle/wiki/Developer-Guide#front-end)
 
 ## Getting Started
 
@@ -32,5 +34,20 @@ Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v
 1. Run `npm install`.
 2. Run `npm run build` (errors related to typing files conflicts can be ignore for now).
 3. Navigate to chrome://extensions and enable Developer Mode.
-5. Choose "Load unpacked extension".
-6. In the dialog, open the directory you just cloned.
+4. Choose "Load unpacked extension".
+5. In the dialog, open your batarangle directory.
+
+You can test out the extension with a quick example app. In a different terminal window:
+
+1. Navigate to *batarangle/example-apps/todo-mvc-example*.
+2. Run `npm install`.
+3. Run `npm install http-server`.
+4. Run `http-server` on the todo-mvc-example root folder.
+
+## Making changes
+
+So you want to make some changes to the application. Again, we recommend taking a look at the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) before trying to make changes to the app, as it will give you a better idea of where to find things.
+
+#### Front-End
+
+So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular 2 app running as an extension, so getting acquainted with [Angular 2](https://angular.io/) is probably a good idea.
