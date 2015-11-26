@@ -59,15 +59,15 @@ So you want to make some changes to the application. Again, we recommend taking 
 
 So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular2 app running as an extension, so getting acquainted with [Angular2](https://angular.io/) is a good idea. We are using a [Flux](https://facebook.github.io/flux/) style application architecture with the help of [RxJS](https://github.com/Reactive-Extensions/RxJS).
 
-_Structure Overview_
-* Front-End
-  * Component
-    * Controller
-    * Template
-  * Actions
-    * User
-    * Backend
-  * Stores
+_frontend structure overview_
+* Actions
+  * example-actions
+* Components
+  * example-component
+    * example-controller
+    * example-template
+* Stores
+  * example-store
 
 #### Components
 
