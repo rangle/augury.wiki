@@ -39,9 +39,9 @@ Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v
 
 You can test out the extension with a quick example app. In a different terminal window:
 
-1. Navigate to *batarangle/example-apps/todo-mvc-example*.
+1. Navigate to **batarangle/example-apps/todo-mvc-example**.
 2. Run `npm install`.
-3. Run `npm install http-server`.
+3. Run `npm install http-server` - if you don't have it already.
 4. Run `http-server` on the todo-mvc-example root folder.
 
 ## Making changes
@@ -50,4 +50,6 @@ So you want to make some changes to the application. Again, we recommend taking 
 
 #### Front-End
 
-So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular 2 app running as an extension, so getting acquainted with [Angular 2](https://angular.io/) is probably a good idea.
+So you want to develop on the front-end (make some logic or visual changes to the extension). This is a self contained Angular 2 app running as an extension, so getting acquainted with [Angular 2](https://angular.io/) is a good idea. We are using a [Flux](https://facebook.github.io/flux/) style application architecture with the help of [RxJS](https://github.com/Reactive-Extensions/RxJS).
+
+The extension is separated into various components (can be found in **batarangle/frontend/components**). If you want to make changes to specific parts of the application, you have to figure out what component they belong to. Each of these components will contain the **.ts** files containing the component class and Angular 2 decorators.
