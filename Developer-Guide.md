@@ -75,18 +75,22 @@ The extension is separated into various components, which can be found in **bata
 
 **Controllers**
 
-Each of these components will have their **.ts** file containing the component class and Angular 2 decorators.
+Each of these components will have their **.ts** file containing the component class and Angular 2 decorators (like @Component or @View). If you want to modify any logic that deals with interaction with the component, this is most likely where you would find it. Most of the logic, constructor, dependencies and related actions are placed within the component class. Any necessary actions, stores or other classes can be imported into the file.
 
 **Templates**
 
-Sometimes we have templates.
+If you want to modify the front-end extension or the application's styles, this is where you would do it.
+If the inline HTML from @View in the controller is too large (or simply due to preference), you can move the templates to their own file within the component.
 
 #### Actions
 
-_The fact or process of doing something, typically to achieve an aim._
+Flux defines an action as a *method exposed by the dispatcher that allows us to trigger a dispatch to the stores, and to include a payload of data*.
+Following flux closely, there is a place where actions for the application are defined. Separation of concerns is what splits these lists of actions (e.g. user and backend actions). These are meant to be imported into controllers to take care of any actions the component might want to accomplish (especially those using the Rx dispatcher).
 
 #### Stores
 
-Where you get groceries.
+_Stores contain the application state and logic._
+
+They are meant to manage the application state, as opposed to simply keeping a record of data, or managing collections of data. Similar to the model in traditional MVC, stores manage the state for a particular domain within the application, meaning they are associated with keeping, storing, and sending of that particular domain's data.
 
 ***
