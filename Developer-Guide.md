@@ -84,8 +84,7 @@ If the inline HTML from @View in the controller is too large (or simply due to p
 
 #### Actions
 
-Flux defines an action as a *method exposed by the dispatcher that allows us to trigger a dispatch to the stores, and to include a payload of data*.
-Following flux closely, there is a place where actions for the application are defined. Separation of concerns is what splits these lists of actions (e.g. user and backend actions). These are meant to be imported into controllers to take care of any actions the component might want to accomplish (especially those using the Rx dispatcher).
+Flux defines an action as a _method exposed by the dispatcher that allows us to trigger a dispatch to the stores, and to include a payload of data_. There is a place where application actions are defined in various lists, due to separation of concerns (e.g. user and backend actions). These are meant to be imported into controllers to take care of any actions that specific component might want to accomplish (especially those using the Rx dispatcher).
 
 #### Stores
 
