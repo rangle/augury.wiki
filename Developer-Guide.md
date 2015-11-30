@@ -15,6 +15,9 @@ Sections
     * [components](https://github.com/rangle/batarangle/wiki/Developer-Guide#components)
     * [actions](https://github.com/rangle/batarangle/wiki/Developer-Guide#actions)
     * [stores](https://github.com/rangle/batarangle/wiki/Developer-Guide#stores)
+* [issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#issues)
+  * [known-issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#known-issues)
+  * [reporting-issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#reporting-issues)
 
 ***
 
@@ -122,12 +125,12 @@ They are meant to manage the application state, as opposed to simply keeping a r
 
 ## Issues
 
-### Where to Find Known Issues
+### Known Issues
 
 We are using GitHub Issues for our public bugs. We will keep track on this and will to make it clear when we have an internal fix in progress. Before filing a new task, try to make sure your problem doesn't already exist. 
 
 We are using [ZenHub](https://www.zenhub.io/) to manage our sprints and milestones. Add it to your GitHub account to see what is in the current sprint/milestone.
 
-### Reporting New Issues
+### Reporting Issues
 
 The best way to get a bug fixed is to provide a test case with either one of the example apps bundled in the repo, or by making your own Angular 2.0 application illustrating the reduced use case.
