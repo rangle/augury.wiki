@@ -7,6 +7,9 @@ Sections
   * [download](https://github.com/rangle/batarangle/wiki/Developer-Guide#download)
   * [using-git](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
   * [building-and-testing](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
+* [general](https://github.com/rangle/batarangle/wiki/Developer-Guide#general)
+  * [coding-style](https://github.com/rangle/batarangle/wiki/Developer-Guide#coding-style)
+  * [recommendations](https://github.com/rangle/batarangle/wiki/Developer-Guide#recommendations)
 * [making-changes](https://github.com/rangle/batarangle/wiki/Developer-Guide#making-changes)
   * [front-end](https://github.com/rangle/batarangle/wiki/Developer-Guide#front-end)
     * [components](https://github.com/rangle/batarangle/wiki/Developer-Guide#components)
@@ -48,6 +51,29 @@ You can test out the extension with a quick example app. In a different terminal
 2. Run `npm install`.
 3. Run `npm install http-server` - if you don't have it already.
 4. Run `http-server` on the todo-mvc-example root folder.
+
+***
+
+## General
+
+The codebase is written with [Typescript](http://www.typescriptlang.org/). You should get acquainted with it if you'd like to understand better or make changes to the codebase.
+
+### Coding Style
+
+* Use semicolons
+* Commas last
+* 2 spaces for indentation (no tabs)
+* Prefer ' over "
+* 80 character line length
+
+More information can be found in tslint.json file of this repository. TypeScript linter is part of our build task and will run in either npm run build or npm start.
+
+### Recommendations
+
+* Batarangle's `npm start` script sets up webpack to run with a watcher on your files, so when you make changes, you don't have to rebuild the extension (it'll do it for you).
+* If the app becomes unresponsive, or a change is not visible, you might need to close and reopen chrome's dev tools.
+* Failing the above, you might have to go to `chrome://extensions` and click on the **Reload** button.
+* You can ignore some chrome warnings for now.
 
 ***
 
@@ -93,3 +119,15 @@ _Stores contain the application state and logic._
 They are meant to manage the application state, as opposed to simply keeping a record of data, or managing collections of data. Similar to the model in traditional MVC, stores manage the state for a particular domain within the application, meaning they are associated with keeping, storing, and sending of that particular domain's data.
 
 ***
+
+## Issues
+
+### Where to Find Known Issues
+
+We are using GitHub Issues for our public bugs. We will keep track on this and will to make it clear when we have an internal fix in progress. Before filing a new task, try to make sure your problem doesn't already exist. 
+
+We are using [ZenHub](https://www.zenhub.io/) to manage our sprints and milestones. Add it to your GitHub account to see what is in the current sprint/milestone.
+
+### Reporting New Issues
+
+The best way to get a bug fixed is to provide a test case with either one of the example apps bundled in the repo, or by making your own Angular 2.0 application illustrating the reduced use case.
