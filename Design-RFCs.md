@@ -1,1 +1,1 @@
-* (RFC Template)[https://github.com/rangle/batarangle/wiki/RFC-Template]
+* [RFC Template](https://github.com/rangle/batarangle/wiki/RFC-Template)
