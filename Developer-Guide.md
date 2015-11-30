@@ -56,7 +56,7 @@ You can test out the extension with a quick example app. In a different terminal
 
 ## General
 
-The codebase is written with [Typescript](http://www.typescriptlang.org/). You should get acquainted with it if you'd like to understand better or make changes to the codebase.
+The codebase is written with [Typescript](http://www.typescriptlang.org/). You should get acquainted with it if you'd like to better understand or make changes to it.
 
 ### Coding Style
 
@@ -66,7 +66,7 @@ The codebase is written with [Typescript](http://www.typescriptlang.org/). You s
 * Prefer ' over "
 * 80 character line length
 
-More information can be found in tslint.json file of this repository. TypeScript linter is part of our build task and will run in either npm run build or npm start.
+More information can be found in tslint.json file of the Batarangle repository. TypeScript linter is part of our build task and will run in either npm run build or npm start.
 
 ### Recommendations
 
