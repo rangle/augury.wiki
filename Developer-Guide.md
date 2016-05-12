@@ -3,39 +3,39 @@
 This document hopes to address issues (reported and unreported) raised by developers trying to setup a developing environment and become handy documentation for making changes to the codebase.
 
 Sections
-* [getting-started](https://github.com/rangle/batarangle/wiki/Developer-Guide#getting-started)
-  * [download](https://github.com/rangle/batarangle/wiki/Developer-Guide#download)
-  * [using-git](https://github.com/rangle/batarangle/wiki/Developer-Guide#using-git)
-  * [building-and-testing](https://github.com/rangle/batarangle/wiki/Developer-Guide#building-and-testing)
-* [general](https://github.com/rangle/batarangle/wiki/Developer-Guide#general)
-  * [coding-style](https://github.com/rangle/batarangle/wiki/Developer-Guide#coding-style)
-  * [recommendations](https://github.com/rangle/batarangle/wiki/Developer-Guide#recommendations)
-* [making-changes](https://github.com/rangle/batarangle/wiki/Developer-Guide#making-changes)
-  * [front-end](https://github.com/rangle/batarangle/wiki/Developer-Guide#front-end)
-    * [components](https://github.com/rangle/batarangle/wiki/Developer-Guide#components)
-    * [actions](https://github.com/rangle/batarangle/wiki/Developer-Guide#actions)
-    * [stores](https://github.com/rangle/batarangle/wiki/Developer-Guide#stores)
-* [issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#issues)
-  * [known-issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#known-issues)
-  * [reporting-issues](https://github.com/rangle/batarangle/wiki/Developer-Guide#reporting-issues)
+* [getting-started](https://github.com/rangle/augury/wiki/Developer-Guide#getting-started)
+  * [download](https://github.com/rangle/augury/wiki/Developer-Guide#download)
+  * [using-git](https://github.com/rangle/augury/wiki/Developer-Guide#using-git)
+  * [building-and-testing](https://github.com/rangle/augury/wiki/Developer-Guide#building-and-testing)
+* [general](https://github.com/rangle/augury/wiki/Developer-Guide#general)
+  * [coding-style](https://github.com/rangle/augury/wiki/Developer-Guide#coding-style)
+  * [recommendations](https://github.com/rangle/augury/wiki/Developer-Guide#recommendations)
+* [making-changes](https://github.com/rangle/augury/wiki/Developer-Guide#making-changes)
+  * [front-end](https://github.com/rangle/augury/wiki/Developer-Guide#front-end)
+    * [components](https://github.com/rangle/augury/wiki/Developer-Guide#components)
+    * [actions](https://github.com/rangle/augury/wiki/Developer-Guide#actions)
+    * [stores](https://github.com/rangle/augury/wiki/Developer-Guide#stores)
+* [issues](https://github.com/rangle/augury/wiki/Developer-Guide#issues)
+  * [known-issues](https://github.com/rangle/augury/wiki/Developer-Guide#known-issues)
+  * [reporting-issues](https://github.com/rangle/augury/wiki/Developer-Guide#reporting-issues)
 
 ***
 
 ## Getting Started
 
-It would be very beneficial if you plan on making changes to the codebase to go over the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) first, or at least have them as reference.
+It would be very beneficial if you plan on making changes to the codebase to go over the [Augury Architecture](https://github.com/rangle/augury/wiki/Batarangle-Architecture) first, or at least have them as a reference.
 
 ### Download
 
 1. Fork the repo and create your branch from `master`.
-2. Add rangle/batarangle to your remotes `git remote add upstream git@github.com:rangle/batarangle.git`.
+2. Add rangle/augury to your remotes `git remote add upstream git@github.com:rangle/augury.git`.
 3. After cloning to local directory, create your own branch.
 
 ### Using Git
 
-Here at Rangle we strive to adhere to the following [guidelines](http://rangle.io/guidelines/#9.1.). It is expected that any PR that is made will be branched off a forked rangle/batarangle master and have a sensible name with a "feature/bug/chore" prefix (e.g. feature-colour-picker).
+Here at Rangle we strive to adhere to the following [guidelines](http://rangle.io/guidelines/#9.1.). It is expected that any PR that is made will be branched off a forked rangle/augury master and have a sensible name with a "feature/bug/chore" prefix (e.g. feature-colour-picker).
 
-Run `git fetch upstream` - if there are changes to rangle/batarangle.  
+Run `git fetch upstream` - if there are changes to rangle/augury.  
 Run `git rebase upstream/master` - to fast forward your local branch to upstream.
 
 Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
@@ -43,17 +43,16 @@ Don't forget to squash your commits. [git-scm.com](https://git-scm.com/book/en/v
 ### Building and Testing
 
 1. Run `npm install`.
-2. Run `npm run build` (errors related to typing files conflicts can be ignore for now).
+2. Run `npm run build` (errors related to typing files conflicts can be ignored for now).
 3. Navigate to chrome://extensions and enable Developer Mode.
 4. Choose "Load unpacked extension".
-5. In the dialog, open your batarangle directory.
+5. In the dialog, open your augury directory.
 
 You can test out the extension with a quick example app. In a different terminal window:
 
-1. Navigate to **batarangle/example-apps/todo-mvc-example**.
+1. Navigate to **augury/example-apps/kitchen-sink-example**.
 2. Run `npm install`.
-3. Run `npm install http-server` - if you don't have it already.
-4. Run `http-server` on the todo-mvc-example root folder.
+3. Run `npm start` on the kitchen-sink-example root folder.
 
 ***
 
@@ -73,7 +72,7 @@ More information can be found in tslint.json file of the Batarangle repository. 
 
 ### Recommendations
 
-* Batarangle's `npm start` script sets up webpack to run with a watcher on your files, so when you make changes, you don't have to rebuild the extension (it'll do it for you).
+* Augury `npm start` script sets up webpack to run with a watcher on your files, so when you make changes, you don't have to rebuild the extension (it'll do it for you).
 * If the app becomes unresponsive, or a change is not visible, you might need to close and reopen chrome's dev tools.
 * Failing the above, you might have to go to `chrome://extensions` and click on the **Reload** button.
 * You can ignore some chrome warnings for now.
@@ -82,7 +81,7 @@ More information can be found in tslint.json file of the Batarangle repository. 
 
 ## Making changes
 
-So you want to make some changes to the application. Again, we recommend taking a look at the [Batarangle Architecture](https://github.com/rangle/batarangle/wiki/Batarangle-Architecture) before trying to make changes to the app, as it will give you a better idea of where to find things.
+So you want to make some changes to the application. Again, we recommend taking a look at the [Augury Architecture](https://github.com/rangle/augury/wiki/Batarangle-Architecture) before trying to make changes to the app, as it will give you a better idea of where to find things.
 
 ### Front-End
 
